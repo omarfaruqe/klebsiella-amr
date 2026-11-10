@@ -53,3 +53,12 @@ estimates for any particular setting.
 | 5% | 38.3% | 97.7% |
 | 10% | 56.8% | 95.2% |
 | 24% (this cohort) | 78.9% | 87.4% |
+
+**Supplementary Table S5.** Per-genome identifiers for the 6,652-genome internal cohort: BV-BRC
+genome identifier, BioSample accession, assembly accession, BioProject accession and SRA run
+accession. Provided as a sheet of the supplementary Excel workbook
+(`supplementary_accessions.xlsx`) rather than reproduced here, the table having 6,652 rows.
+
+**Supplementary Table S6.** Assembly, BioSample and BioProject accessions for the 270 isolates of
+the external validation cohort, with their harmonised colistin phenotypes and the provenance of
+each label. Provided as a sheet of the same supplementary Excel workbook.

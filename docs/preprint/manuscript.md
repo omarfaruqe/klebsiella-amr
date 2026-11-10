@@ -45,13 +45,38 @@ mechanism-specified rule baseline, harmonise breakpoints, and use lineage-aware 
 
 All data supporting this study are publicly available, and no new sequence data were generated.
 
-Genome assemblies and antimicrobial susceptibility records for the internal cohort were obtained
-from BV-BRC (https://www.bv-brc.org). The external validation cohort derives from NCBI Pathogen
-Detection (https://www.ncbi.nlm.nih.gov/pathogens), retrieved by joining the `pdbrowser.ast` and
-`pdbrowser.isolates` tables; the query used is version-controlled alongside the code that consumes
-it. Assemblies for that cohort were downloaded from NCBI Datasets by assembly accession, and the
-complete accession list with per-file SHA-256 checksums is provided in the repository. Phenotype
-interpretation follows the EUCAST Clinical Breakpoint Tables v16.1 (https://www.eucast.org).
+The 6,652-genome internal cohort was obtained from BV-BRC (https://www.bv-brc.org) and derives
+from 55 BioProjects:
+
+PRJDB10842, PRJEB10018, PRJEB10561, PRJEB11403, PRJEB1272, PRJEB1800, PRJEB19229, PRJEB22890,
+PRJEB24082, PRJEB24085, PRJEB27256, PRJEB28400, PRJEB29424, PRJEB29745, PRJEB31361, PRJEB34922,
+PRJEB38289, PRJEB5065, PRJEB6891, PRJEB7661, PRJNA278886, PRJNA288601, PRJNA292901,
+PRJNA292902, PRJNA292904, PRJNA296771, PRJNA298912, PRJNA307517, PRJNA312972, PRJNA316321,
+PRJNA339821, PRJNA351909, PRJNA356818, PRJNA375812, PRJNA376414, PRJNA385863, PRJNA389557,
+PRJNA391211, PRJNA391323, PRJNA396774, PRJNA401330, PRJNA408002, PRJNA408064, PRJNA428905,
+PRJNA490421, PRJNA497126, PRJNA504600, PRJNA522621, PRJNA530794, PRJNA553055, PRJNA579879,
+PRJNA609897, PRJNA643814, PRJNA736690, PRJNA925003.
+
+Per-genome identifiers for all 6,652 genomes — BV-BRC genome identifier, BioSample accession,
+assembly accession, BioProject accession and SRA run accession — are listed in Supplementary
+Table S5. Coverage
+is incomplete in the source database: 6,420 genomes (96.5%) carry a BioSample accession, 2,543
+(38.2%) an NCBI assembly accession and 6,290 (94.6%) an SRA run accession, while 232 (3.5%) carry
+neither a BioSample nor an assembly accession and are identifiable only by their BV-BRC genome
+identifier. Assemblies were therefore retrieved by BV-BRC identifier rather than by assembly
+accession.
+
+The external validation cohort derives from NCBI Pathogen Detection
+(https://www.ncbi.nlm.nih.gov/pathogens), retrieved by joining the `pdbrowser.ast` and
+`pdbrowser.isolates` tables; the query is version-controlled alongside the code that consumes it.
+Assemblies were downloaded from NCBI Datasets by assembly accession and verified against each
+archive's checksum. All 270 assembly accessions, with their BioSample and BioProject accessions
+(79 BioProjects) and harmonised colistin phenotypes, are listed in Supplementary Table S6.
+
+Supplementary Tables S5 and S6 are provided together as a supplementary Excel workbook
+(`supplementary_accessions.xlsx`), the number of accessions being greater than can reasonably be
+listed here. Phenotype interpretation follows the
+EUCAST Clinical Breakpoint Tables v16.1 (https://www.eucast.org).
 
 Analysis code, pinned software environments, provenance manifests recording queries, retrieval
 timestamps and checksums, architecture decision records, derived tables and figure sources are
