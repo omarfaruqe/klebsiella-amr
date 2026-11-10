@@ -81,7 +81,7 @@ EUCAST Clinical Breakpoint Tables v16.1 (https://www.eucast.org).
 Analysis code, pinned software environments, provenance manifests recording queries, retrieval
 timestamps and checksums, architecture decision records, derived tables and figure sources are
 available at https://github.com/omarfaruqe/klebsiella-amr and archived at Zenodo
-(DOI 10.5281/zenodo.23668062 for the version reported here; 10.5281/zenodo.23634239 resolves to
+(DOI 10.5281/zenodo.24095824 for the version reported here; 10.5281/zenodo.23634239 resolves to
 all versions), and include a model card. Every reported figure and table regenerates
 deterministically from the documented pipeline for a fixed seed.
 
