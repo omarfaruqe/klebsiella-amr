@@ -35,8 +35,12 @@ same unfitted rule ranged from 39.5% to 70.6% sensitivity between collections, s
 composition of colistin resistance differs substantially between isolate sets, bounding what any
 fixed rule can achieve.
 
-We believe the work falls within the Journal's scope, specifically the mechanisms and genetics of
-antimicrobial resistance and the genetic basis of antimicrobial resistance.
+The work falls within two of the Journal's stated areas of interest. It addresses the mechanisms
+and genetics of antimicrobial resistance: the regulatory mechanism by which MgrB loss de-represses
+PhoPQ and reduces colistin binding, the insertion-sequence genetics underlying that loss, and the
+epidemiology of how its contribution varies between collections. It also addresses the genetic
+basis of antimicrobial resistance directly, by identifying a resistance lesion that is
+systematically invisible to the screens in routine use and showing how to detect it.
 
 The manuscript is original, has not been published previously, and is not under consideration
 elsewhere. Both authors have approved the submission. No new sequence data were generated; all
