@@ -244,7 +244,7 @@ points, 39.5% to 45.5%), which already detects MgrB truncation by sequence cover
 the appropriate comparator for the state of the art, and the honest gain is therefore six points.
 Notably, the *mgrB* check used alone, with no gene screen, slightly exceeds Kleborate alone.
 
-![Figure 1](../../reports/figures/colistin_mgrb_light.png)
+![Figure 1](figures/figure1_colistin_mgrb.png)
 
 **Figure 1.** Colistin sensitivity and specificity for each rule, with and without the targeted
 *mgrB* disruption check. Dots are point estimates, bars 95% Wilson intervals; broth-microdilution
@@ -312,7 +312,7 @@ the mechanistic composition of colistin resistance genuinely differs between col
 reflecting differences in clonal background, geography and selection history. Any fixed rule
 inherits this limit.
 
-![Figure 2](../../reports/figures/colistin_transfer_light.png)
+![Figure 2](figures/figure2_colistin_transfer.png)
 
 **Figure 2.** Sensitivity of the *mgrB* disruption rule in each held-out study. The rule is
 mechanism-specified and fitted to nothing, so the spread reflects differing mechanistic composition
