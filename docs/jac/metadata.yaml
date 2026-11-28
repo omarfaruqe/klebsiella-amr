@@ -1,0 +1,12 @@
+# JAC needs a full title page in the body (running title, corresponding author's telephone and
+# fax, word counts), so the title and author list are NOT set here: the manuscript's own H1 and
+# byline are rendered instead, and build_pdf.sh no longer strips them.
+abstract: false
+papersize: a4
+linestretch: 2.0
+header-includes:
+  - \usepackage{xurl}
+  - \emergencystretch=3em
+  - \usepackage{lineno}
+  - \linenumbers
+  - \pagestyle{empty}
