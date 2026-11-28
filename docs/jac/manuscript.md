@@ -2,15 +2,15 @@
 
 **Running title:** *mgrB* integrity and colistin resistance
 
-Md Omar Faruqe and Md Humayun Kabir
+Md Omar Faruqe and Md. Humayun Kabir
 
 Department of Computer Science and Engineering, University of Rajshahi, Rajshahi 6205, Bangladesh
 
-ORCID: Md Omar Faruqe, 0000-0002-1226-7226; Md Humayun Kabir, 0000-0002-2640-2361
+ORCID: Md Omar Faruqe, 0000-0002-1226-7226; Md. Humayun Kabir, 0000-0002-2640-2361
 
-**Corresponding author.** Md Humayun Kabir, Department of Computer Science and Engineering,
-University of Rajshahi, Rajshahi 6205, Bangladesh. Tel: [TO BE SUPPLIED];
-Fax: [TO BE SUPPLIED]; E-mail: hkj_cse@ru.ac.bd
+**Corresponding author.** Md. Humayun Kabir, Department of Computer Science and Engineering,
+University of Rajshahi, Rajshahi 6205, Bangladesh. Tel: +880 171 408 1167;
+Fax: none; E-mail: hkj_cse@ru.ac.bd
 
 **Keywords:** colistin, *Klebsiella pneumoniae*, *mgrB*, antimicrobial resistance, whole-genome
 sequencing, insertion sequences

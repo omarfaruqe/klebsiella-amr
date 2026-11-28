@@ -2,7 +2,7 @@
 
 **A targeted *mgrB* integrity check for genomic detection of colistin resistance in *Klebsiella pneumoniae*: development and external validation**
 
-Md Omar Faruqe and Md Humayun Kabir
+Md Omar Faruqe and Md. Humayun Kabir
 
 ## Supplementary tables
 
